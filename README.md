@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg?v=11" alt="Suchith K — DevOps Engineer" width="100%">
+<img src="./assets/hero.svg?v=11" alt="Loukik — DevOps Engineer" width="100%">
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-SUCHITH--K-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=3A3A3A)](https://www.linkedin.com/in/suchith-k-0262a5252/)
 [![GitHub](https://img.shields.io/badge/GITHUB-SUCHITH--K--GIT-7C3AED?style=for-the-badge&logo=github&logoColor=white&labelColor=3A3A3A)](https://github.com/Suchith-K-git)
